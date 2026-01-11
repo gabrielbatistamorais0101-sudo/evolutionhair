@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Evolution Hair</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+
+        header {
+            background-color: #000;
+            padding: 15px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #d4af37;
+            margin: 0;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .social a {
+            display: inline-block;
+            margin: 10px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Evolution Hair</h1>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#trabalhos">Trabalhos</a>
+        <a href="#sobre">Sobre Nós</a>
+    </nav>
+</header>
+
+<!-- 1ª PÁGINA / INÍCIO -->
+<section id="inicio">
+    <h2>Bem-vindo à Evolution Hair</h2>
+    <p>
+        A Evolution Hair é referência em beleza, transformação e autoestima.
+        Aqui, cada cliente recebe um atendimento único, com profissionalismo,
+        carinho e excelência.
+    </p>
+
+    <p>
+        Agende agora mesmo seu horário e viva a sua melhor versão.
+    </p>
+
+    <a class="btn" href="https://l.instagram.com/?u=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5531993606552%26text%3DOl%25C3%25A1%2B%25C3%2582ngela%2Bmeu%2Bnome%2B%25C3%25A9" target="_blank">
+        Agendar pelo WhatsApp
+    </a>
+</section>
+
+<!-- 2ª PÁGINA / TRABALHOS -->
+<section id="trabalhos">
+    <h2>Trabalhos Realizados</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <p>Antes e Depois incrível ✨</p>
+            <p>A cliente amou o resultado!</p>
+            <a href="https://www.instagram.com/p/DSBrGmHDnjc/" target="_blank">
+                Ver no Instagram
+            </a>
+        </div>
+
+        <div class="card">
+            <p>Transformação completa 💇‍♀️</p>
+            <p>Resultado impecável e cliente satisfeita!</p>
+            <a href="https://www.instagram.com/p/DRutoFlDl2h/" target="_blank">
+                Ver no Instagram
+            </a>
+        </div>
+
+        <div class="card">
+            <p>Trabalho feito com excelência ✨</p>
+            <p>Mais uma cliente feliz!</p>
+            <a href="https://www.instagram.com/p/DRagJCsjs5k/" target="_blank">
+                Ver no Instagram
+            </a>
+        </div>
+
+        <div class="card">
+            <p>Veja como ficou o resultado final 💖</p>
+            <p>Simplesmente perfeito!</p>
+            <a href="https://www.instagram.com/reel/DPz_Bq5jmEF/" target="_blank">
+                Ver no Instagram
+            </a>
+        </div>
+
+        <div class="card">
+            <p>Resultado que encanta ✨</p>
+            <p>Cliente apaixonada pelo visual!</p>
+            <a href="https://www.instagram.com/reel/DOM7kjKjqUt/" target="_blank">
+                Ver no Instagram
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- 3ª PÁGINA / SOBRE NÓS -->
+<section id="sobre">
+    <h2>Sobre Nós</h2>
+
+    <p>
+        A <strong>Evolution Hair</strong> é comandada por <strong>Angela</strong>,
+        uma profissional com mais de <strong>30 anos de experiência</strong>
+        na área da beleza.
+    </p>
+
+    <p>
+        Ao longo de sua carreira, Angela conquistou diversos títulos, prêmios
+        e milhares de avaliações positivas, sendo reconhecida pela confiança,
+        qualidade e amor pelo que faz.
+    </p>
+
+    <p>
+        São inúmeras clientes satisfeitas, que confiam no seu trabalho
+        e indicam a Evolution Hair como referência em transformação e cuidado.
+    </p>
+
+    <div class="social">
+        <a class="btn" href="https://www.instagram.com/evolutionhairbh" target="_blank">
+            Instagram
+        </a>
+
+        <a class="btn" href="https://l.instagram.com/?u=https%3A%2F%2Fapi.whatsapp.com%2Fsend%3Fphone%3D5531993606552%26text%3DOl%25C3%25A1%2B%25C3%2582ngela%2Bmeu%2Bnome%2B%25C3%25A9" target="_blank">
+            WhatsApp
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 - Evolution Hair | Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
